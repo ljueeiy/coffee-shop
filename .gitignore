@@ -1,0 +1,11 @@
+# 1. 민감 정보 & 비밀키 (절대 업로드 금지!)
+.env
+*.pem
+secrets.json
+
+# 2. 대용량 의존성 & OS 임시 파일
+node_modules/
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
